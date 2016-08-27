@@ -1,10 +1,6 @@
 # Polymorphic Association of Comment Model
 
-
-
 In rails framework, ActiveRecord is built-in as ORM . And also, a specific model can be associated into any type of models. In this walkthrough, you can confirm the usage of polymorphic association step by step.
-
-
 
 > **Requirements** : Gemfile
 >
@@ -18,8 +14,6 @@ In rails framework, ActiveRecord is built-in as ORM . And also, a specific model
 > end
 > ```
 
-
-
 ## 1. Define Comment Model for Polymorphic
 
 1.   Generate `Comment` model for polymorphic association
@@ -27,9 +21,6 @@ In rails framework, ActiveRecord is built-in as ORM . And also, a specific model
 2.   Declare has_many association in associated model class using `as: :commentable` option
 
 3.   Define a nested resource routing for comments and their associated resources
-
-     ​
-
 
 
 ## 2. Define A Controller
@@ -50,9 +41,6 @@ In rails framework, ActiveRecord is built-in as ORM . And also, a specific model
 4. Define `set_comment` method for before_action
 
 5. Define `comment_params` method for strong parameters
-
-   ​
-
 
 
 ## 3. Compose Comment Frame in View Template
@@ -109,9 +97,6 @@ In rails framework, ActiveRecord is built-in as ORM . And also, a specific model
       <% end %>
       ```
 
-
-
-
 ## 4. Create Action JS files
 
 ###     1) create.js.erb
@@ -166,8 +151,6 @@ $('#comment_<%= @comment.id %> .comment_content textarea').trigger('keyup');
 <% end %>
 ```
 
-
-
 ## 5. Stylesheets, SCSS
 
 1.   application.scss
@@ -178,7 +161,6 @@ $('#comment_<%= @comment.id %> .comment_content textarea').trigger('keyup');
      @import "posts";
      @import "comments";
      ```
-
 
 2.   comments.scss
 
@@ -232,7 +214,6 @@ $('#comment_<%= @comment.id %> .comment_content textarea').trigger('keyup');
      }
      ```
 
-     ​
 
 ## 6. Javascript and Coffeescript
 
@@ -268,4 +249,3 @@ $('#comment_<%= @comment.id %> .comment_content textarea').trigger('keyup');
          $(this).remove()
        return
      ```
-
